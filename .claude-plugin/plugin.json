@@ -1,0 +1,5 @@
+{
+  "name": "react-engineer",
+  "version": "1.0.0",
+  "description": "React engineer — enforces folder-per-component, UI components, CSS tokens, linting, and commit conventions across loyalty platform React projects"
+}

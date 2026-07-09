@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "react-engineer-skill",
+  "description": "React engineer skill + architecture docs for loyalty platform React apps",
+  "owner": {
+    "name": "icemobilelab",
+    "email": "dev@icemobilelab.com"
+  },
+  "plugins": [
+    {
+      "name": "react-engineer",
+      "description": "React engineer — enforces folder-per-component, UI components, CSS tokens, linting, and commit conventions across loyalty platform React projects",
+      "source": ".",
+      "category": "development"
+    }
+  ]
+}
